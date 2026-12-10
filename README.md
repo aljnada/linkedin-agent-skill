@@ -1,3 +1,11 @@
+# مهارات لينكدإن لـClaude · بالعربي
+
+نسخة من [Jakeschincariol/linkedin-agent-skill](https://github.com/Jakeschincariol/linkedin-agent-skill) (رخصة MIT، © جيك شينكاريول)، مع شرح بالعربي من [@hamada.5am](https://www.instagram.com/hamada.5am/).
+
+**English:** Arabic edition of Jake Schincariol's LinkedIn skills (MIT). Original files and LICENSE are unchanged; the original README is kept as [`README.en.md`](README.en.md).
+
+---
+
 # The LinkedIn agent skill
 
 Eleven Claude skills that run a LinkedIn account. Free, MIT, no signup, no API
