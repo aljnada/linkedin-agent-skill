@@ -1,8 +1,12 @@
+<div dir="rtl">
+
 # مهارات لينكدإن لـClaude · بالعربي
 
-نسخة من [Jakeschincariol/linkedin-agent-skill](https://github.com/Jakeschincariol/linkedin-agent-skill) (رخصة MIT، © جيك شينكاريول)، مع شرح بالعربي من [@hamada.5am](https://www.instagram.com/hamada.5am/).
+نسخة من [Jakeschincariol/linkedin-agent-skill](https://github.com/Jakeschincariol/linkedin-agent-skill) (رخصة MIT، © جيك شينكاريول)، من [@hamada.5am](https://www.instagram.com/hamada.5am/).
 
-**English:** Arabic edition of Jake Schincariol's LinkedIn skills (MIT). Original files and LICENSE are unchanged; the original README is kept as [`README.en.md`](README.en.md).
+</div>
+
+**English:** Arabic edition of Jake Schincariol's LinkedIn skills (MIT). Original files and LICENSE unchanged; original README also kept as [`README.en.md`](README.en.md).
 
 ---
 
